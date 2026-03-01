@@ -3,9 +3,8 @@ class ClaudeUsageMeter < Formula
 
   desc "Floating desktop widget showing Claude API usage"
   homepage "https://github.com/yonathanamir/claude-usage-meter"
-  # TODO: Update URL and sha256 after tagging v1.2.0 release
   url "https://github.com/yonathanamir/claude-usage-meter/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "PLACEHOLDER_REPLACE_AFTER_TAGGING"
+  sha256 "494de20c3ab3c128f892380451721672ea0f31f69f3f12768977a1f96643592f"
   license "MIT"
 
   depends_on "python@3.13"
